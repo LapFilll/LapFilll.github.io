@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Workout Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Montserrat:wght@200;400;500;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="background-overlay"></div>
+    
+    <div class="dashboard-wrapper">
+        <header class="main-header">
+            <div class="header-spacer"></div>
+            <h1 id="current-day" class="font-luxury">Loading</h1>
+            <div class="datetime-block">
+                <span id="current-time" class="time-display">00:00:00</span>
+                <span id="current-date" class="date-display">00.00.00</span>
+            </div>
+        </header>
+
+        <main class="content-grid">
+            <section class="workout-card today-card">
+                <div class="card-inner">
+                    <div class="card-header">
+                        <span class="status-tag">Сегодня</span>
+                        <h2 id="today-title" class="target-focus">Загрузка...</h2>
+                    </div>
+                    <div class="exercise-list-wrapper">
+                        <ul id="today-exercises" class="exercise-list"></ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="workout-card tomorrow-card">
+                <div class="card-inner">
+                    <div class="card-header">
+                        <span class="status-tag">Завтра</span>
+                        <h2 id="tomorrow-title" class="target-focus">Загрузка...</h2>
+                    </div>
+                    <div class="exercise-list-wrapper">
+                        <ul id="tomorrow-exercises" class="exercise-list"></ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="list.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
